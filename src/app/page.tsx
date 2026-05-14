@@ -80,7 +80,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/factory-managers-talk-about-new-photovoltaics-materials-internet-videocall_482257-119361.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/factory-managers-talk-about-new-photovoltaics-materials-internet-videocall_482257-119361.jpg?_wi=1"
       avatars={[
         {
           src: "http://img.b2bpic.net/free-photo/modern-convention-center_116348-20.jpg",
@@ -115,7 +115,7 @@ export default function LandingPage() {
       description="Nokhbat Al-Dar General Trading Company Ltd. is an Iraqi company working in general trading and solar energy solutions for homes and businesses."
       subdescription="We focus on practical, well-studied solar systems based on suitable equipment, organized implementation, and clear after-sales follow-up."
       icon={ShieldCheck}
-      imageSrc="http://img.b2bpic.net/free-photo/factory-management-executives-discuss-automation-strategies_482257-123426.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/factory-management-executives-discuss-automation-strategies_482257-123426.jpg?_wi=1"
       mediaAnimation="slide-up"
     />
   </div>
@@ -129,28 +129,28 @@ export default function LandingPage() {
           title: "Load Study",
           description: "Accurate analysis of your energy requirements.",
           buttonIcon: "Zap",
-          imageSrc: "http://img.b2bpic.net/free-photo/male-expert-uses-tablet-with-chroma-key-display-leveraging-dashboards_482257-126212.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/male-expert-uses-tablet-with-chroma-key-display-leveraging-dashboards_482257-126212.jpg?_wi=1",
           imageAlt: "smart energy monitoring dashboard",
         },
         {
           title: "System Design",
           description: "Custom designs for efficiency and durability.",
           buttonIcon: "Settings",
-          imageSrc: "http://img.b2bpic.net/free-photo/factory-managers-talk-about-new-photovoltaics-materials-internet-videocall_482257-119361.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/factory-managers-talk-about-new-photovoltaics-materials-internet-videocall_482257-119361.jpg?_wi=2",
           imageAlt: "smart energy monitoring dashboard",
         },
         {
           title: "Equipment Supply",
           description: "High-quality panels, batteries, and inverters.",
           buttonIcon: "Package",
-          imageSrc: "http://img.b2bpic.net/free-photo/factory-management-executives-discuss-automation-strategies_482257-123426.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/factory-management-executives-discuss-automation-strategies_482257-123426.jpg?_wi=2",
           imageAlt: "smart energy monitoring dashboard",
         },
         {
           title: "Maintenance",
           description: "Ongoing support and performance testing.",
           buttonIcon: "Wrench",
-          imageSrc: "http://img.b2bpic.net/free-photo/side-view-man-working-service_23-2150171258.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/side-view-man-working-service_23-2150171258.jpg?_wi=1",
           imageAlt: "smart energy monitoring dashboard",
         },
       ]}
@@ -217,28 +217,28 @@ export default function LandingPage() {
           title: "Production Tracking",
           description: "Monitor real-time energy output.",
           buttonIcon: "Activity",
-          imageSrc: "http://img.b2bpic.net/free-photo/side-view-man-working-service_23-2150171258.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/side-view-man-working-service_23-2150171258.jpg?_wi=2",
           imageAlt: "solar installation maintenance",
         },
         {
           title: "Battery Insights",
           description: "Status and health tracking.",
           buttonIcon: "BatteryCharging",
-          imageSrc: "http://img.b2bpic.net/free-photo/factory-managers-talk-about-new-photovoltaics-materials-internet-videocall_482257-119361.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/factory-managers-talk-about-new-photovoltaics-materials-internet-videocall_482257-119361.jpg?_wi=3",
           imageAlt: "solar installation maintenance",
         },
         {
           title: "Technical Alerts",
           description: "Early issue detection.",
           buttonIcon: "AlertCircle",
-          imageSrc: "http://img.b2bpic.net/free-photo/factory-management-executives-discuss-automation-strategies_482257-123426.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/factory-management-executives-discuss-automation-strategies_482257-123426.jpg?_wi=3",
           imageAlt: "solar installation maintenance",
         },
         {
           title: "Data Analysis",
           description: "Optimization for efficiency.",
           buttonIcon: "Database",
-          imageSrc: "http://img.b2bpic.net/free-photo/male-expert-uses-tablet-with-chroma-key-display-leveraging-dashboards_482257-126212.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/male-expert-uses-tablet-with-chroma-key-display-leveraging-dashboards_482257-126212.jpg?_wi=2",
           imageAlt: "solar installation maintenance",
         },
       ]}
@@ -372,7 +372,7 @@ export default function LandingPage() {
           role: "Transparent",
           company: "Nokhbat Al-Dar",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/factory-managers-talk-about-new-photovoltaics-materials-internet-videocall_482257-119361.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/factory-managers-talk-about-new-photovoltaics-materials-internet-videocall_482257-119361.jpg?_wi=4",
           imageAlt: "Businessmen in photovoltaics factory doing financial investments",
         },
         {
@@ -381,7 +381,7 @@ export default function LandingPage() {
           role: "Efficient",
           company: "Nokhbat Al-Dar",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/factory-management-executives-discuss-automation-strategies_482257-123426.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/factory-management-executives-discuss-automation-strategies_482257-123426.jpg?_wi=4",
           imageAlt: "Businessmen in photovoltaics factory doing financial investments",
         },
         {
@@ -390,7 +390,7 @@ export default function LandingPage() {
           role: "Standardized",
           company: "Nokhbat Al-Dar",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/male-expert-uses-tablet-with-chroma-key-display-leveraging-dashboards_482257-126212.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/male-expert-uses-tablet-with-chroma-key-display-leveraging-dashboards_482257-126212.jpg?_wi=3",
           imageAlt: "Businessmen in photovoltaics factory doing financial investments",
         },
         {
@@ -399,7 +399,7 @@ export default function LandingPage() {
           role: "Ongoing",
           company: "Nokhbat Al-Dar",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/side-view-man-working-service_23-2150171258.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/side-view-man-working-service_23-2150171258.jpg?_wi=3",
           imageAlt: "Businessmen in photovoltaics factory doing financial investments",
         },
       ]}
