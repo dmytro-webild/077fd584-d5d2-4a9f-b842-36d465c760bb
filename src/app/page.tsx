@@ -51,7 +51,7 @@ export default function LandingPage() {
             title="Smart Solar Energy Solutions for Homes and Businesses in Iraq"
             description="Nokhbat Al-Dar General Trading Company provides integrated solar energy solutions, from studying customer needs and supplying equipment to installation, operation, and follow-up."
             buttons={[{ text: "WhatsApp", href: "https://wa.me/9647803900800" }, { text: "Request a Quote", href: "#contact" }]}
-            imageSrc="http://img.b2bpic.net/free-photo/factory-managers-talk-about-new-photovoltaics-materials-internet-videocall_482257-119361.jpg"
+            imageSrc="http://img.b2bpic.net/free-photo/factory-managers-talk-about-new-photovoltaics-materials-internet-videocall_482257-119361.jpg?_wi=1"
             avatars={[{ src: "http://img.b2bpic.net/free-photo/modern-convention-center_116348-20.jpg", alt: "Modern convention center" }, { src: "http://img.b2bpic.net/free-photo/beach-with-giant-sculptures-pigeons_1127-2264.jpg", alt: "Beach with giant sculptures of pigeons" }, { src: "http://img.b2bpic.net/free-photo/wakeboard-wakeboarding-jumping-sunset_1321-1300.jpg", alt: "wakeboard" }, { src: "http://img.b2bpic.net/free-photo/beautiful-aerial-view-beach-sea_74190-6818.jpg", alt: "Beautiful aerial view" }, { src: "http://img.b2bpic.net/free-photo/solar-panels-plant-manager-presents-manufacturing-strategies-investors_482257-123435.jpg", alt: "Solar panels" }]}
             avatarText="Trusted by 500+ satisfied clients across Iraq"
           />
@@ -65,7 +65,7 @@ export default function LandingPage() {
             description="Nokhbat Al-Dar General Trading Company Ltd. is an Iraqi company working in general trading and solar energy solutions for homes and businesses."
             subdescription="We focus on practical, well-studied solar systems based on suitable equipment, organized implementation, and clear after-sales follow-up."
             icon={ShieldCheck}
-            imageSrc="http://img.b2bpic.net/free-photo/factory-management-executives-discuss-automation-strategies_482257-123426.jpg"
+            imageSrc="http://img.b2bpic.net/free-photo/factory-management-executives-discuss-automation-strategies_482257-123426.jpg?_wi=1"
             mediaAnimation="slide-up"
           />
         </div>
@@ -75,10 +75,10 @@ export default function LandingPage() {
             textboxLayout="default"
             useInvertedBackground={true}
             features={[
-              { title: "Load Study", description: "Accurate analysis of your energy requirements.", buttonIcon: Zap, imageSrc: "http://img.b2bpic.net/free-photo/male-expert-uses-tablet-with-chroma-key-display-leveraging-dashboards_482257-126212.jpg", imageAlt: "smart energy" },
-              { title: "System Design", description: "Custom designs for efficiency and durability.", buttonIcon: Settings, imageSrc: "http://img.b2bpic.net/free-photo/factory-managers-talk-about-new-photovoltaics-materials-internet-videocall_482257-119361.jpg", imageAlt: "smart energy" },
-              { title: "Equipment Supply", description: "High-quality panels, batteries, and inverters.", buttonIcon: Package, imageSrc: "http://img.b2bpic.net/free-photo/factory-management-executives-discuss-automation-strategies_482257-123426.jpg", imageAlt: "smart energy" },
-              { title: "Maintenance", description: "Ongoing support and performance testing.", buttonIcon: Wrench, imageSrc: "http://img.b2bpic.net/free-photo/side-view-man-working-service_23-2150171258.jpg", imageAlt: "smart energy" }
+              { title: "Load Study", description: "Accurate analysis of your energy requirements.", buttonIcon: Zap, imageSrc: "http://img.b2bpic.net/free-photo/male-expert-uses-tablet-with-chroma-key-display-leveraging-dashboards_482257-126212.jpg?_wi=1", imageAlt: "smart energy" },
+              { title: "System Design", description: "Custom designs for efficiency and durability.", buttonIcon: Settings, imageSrc: "http://img.b2bpic.net/free-photo/factory-managers-talk-about-new-photovoltaics-materials-internet-videocall_482257-119361.jpg?_wi=2", imageAlt: "smart energy" },
+              { title: "Equipment Supply", description: "High-quality panels, batteries, and inverters.", buttonIcon: Package, imageSrc: "http://img.b2bpic.net/free-photo/factory-management-executives-discuss-automation-strategies_482257-123426.jpg?_wi=2", imageAlt: "smart energy" },
+              { title: "Maintenance", description: "Ongoing support and performance testing.", buttonIcon: Wrench, imageSrc: "http://img.b2bpic.net/free-photo/side-view-man-working-service_23-2150171258.jpg?_wi=1", imageAlt: "smart energy" }
             ]}
             title="Solar Energy Services"
             description="Integrated professional services for complete energy independence."
@@ -109,10 +109,10 @@ export default function LandingPage() {
             textboxLayout="default"
             useInvertedBackground={true}
             features={[
-              { title: "Production Tracking", description: "Monitor real-time energy output.", buttonIcon: Activity, imageSrc: "http://img.b2bpic.net/free-photo/side-view-man-working-service_23-2150171258.jpg", imageAlt: "monitoring" },
-              { title: "Battery Insights", description: "Status and health tracking.", buttonIcon: BatteryCharging, imageSrc: "http://img.b2bpic.net/free-photo/factory-managers-talk-about-new-photovoltaics-materials-internet-videocall_482257-119361.jpg", imageAlt: "monitoring" },
-              { title: "Technical Alerts", description: "Early issue detection.", buttonIcon: AlertCircle, imageSrc: "http://img.b2bpic.net/free-photo/factory-management-executives-discuss-automation-strategies_482257-123426.jpg", imageAlt: "monitoring" },
-              { title: "Data Analysis", description: "Optimization for efficiency.", buttonIcon: Database, imageSrc: "http://img.b2bpic.net/free-photo/male-expert-uses-tablet-with-chroma-key-display-leveraging-dashboards_482257-126212.jpg", imageAlt: "monitoring" }
+              { title: "Production Tracking", description: "Monitor real-time energy output.", buttonIcon: Activity, imageSrc: "http://img.b2bpic.net/free-photo/side-view-man-working-service_23-2150171258.jpg?_wi=2", imageAlt: "monitoring" },
+              { title: "Battery Insights", description: "Status and health tracking.", buttonIcon: BatteryCharging, imageSrc: "http://img.b2bpic.net/free-photo/factory-managers-talk-about-new-photovoltaics-materials-internet-videocall_482257-119361.jpg?_wi=3", imageAlt: "monitoring" },
+              { title: "Technical Alerts", description: "Early issue detection.", buttonIcon: AlertCircle, imageSrc: "http://img.b2bpic.net/free-photo/factory-management-executives-discuss-automation-strategies_482257-123426.jpg?_wi=3", imageAlt: "monitoring" },
+              { title: "Data Analysis", description: "Optimization for efficiency.", buttonIcon: Database, imageSrc: "http://img.b2bpic.net/free-photo/male-expert-uses-tablet-with-chroma-key-display-leveraging-dashboards_482257-126212.jpg?_wi=2", imageAlt: "monitoring" }
             ]}
             title="Smart AI Monitoring"
             description="Track production, consumption, and alerts in real-time."
